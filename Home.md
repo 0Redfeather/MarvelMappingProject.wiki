@@ -6,7 +6,7 @@ This is the info for our Marvel Map
 
 ##  **Our Goals:**
 
-  * Develop a Narrative: Origins of Marvel Heroes and possibly Villains in New York City
+  * Develop a Narrative: Origins of Marvel Heroes and possibly Villains in New York City or maybe vial battles of the Marvel Universe?
   * Create a web page displaying a map of locations for those origins
      * Title with description of the narrative 
      * edge to edge map (no margin)
