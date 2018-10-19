@@ -17,17 +17,21 @@ This is the info for our Marvel Map
   * Extra points for using front end framework (Bootstrap)
   * Super extra points for building a way to toggle between sites of memory in some way.
     
-## Heroe Locations:
+## Hero Locations:
 
-_Tony Stark's Tower__
+_Tony Stark's Tower_
 * Location: 4 Times Square, Condé Nast Building, Midtown Manhattan;
 * Wikipedia link: https://en.wikipedia.org/wiki/Stark_Tower
 * Image address: https://vignette.wikia.nocookie.net/ironman/images/b/b8/Photo%28178%29.JPG/revision/latest?cb=20130606143600
     
-__Jessica Jones' office/apartment
+_Jessica Jones' office/apartment_
 * Location: Somewhere in New York.
 * Wikipedia link:
 * Image Address: 
     
-__Dr. Strange's Layer
-* Location
+_Dr. Strange's Layer_
+* Location:
+* Wiki link:
+* Image Adress: 
+
+## Villains locations:
