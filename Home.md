@@ -41,9 +41,13 @@ _Jessica Jones' office/apartment (TV Series)_
 * Location: Hell's Kitchen
 * Wikipedia link: https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)
 
-_ Gem Theater: Base and Home of Jessica Jones & Luke Cage (Comic)_
+_Gem Theater: Base and Home of Jessica Jones & Luke Cage (Comic)_
 * Location: 42nd street near Time Square
 * Wikipedia Link: http://marvel.wikia.com/wiki/Gem_Theater
+
+_Daredevil home_
+* Location: Hell's Kitchen
+* Wiki Source: https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)
     
 _Dr. Strange's Layer_
 * Location:
@@ -51,3 +55,15 @@ _Dr. Strange's Layer_
 * Image Adress: 
 
 ## Villains locations:
+
+_Oscorp Tower_
+* Location:
+* Link:
+
+_Bullseye Hometown_
+* Location: The Bronx
+* Wiki Link: https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)
+
+_King Pin_
+* Location: Just generally NYC, They never specify
+* Wiki Link: https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)
