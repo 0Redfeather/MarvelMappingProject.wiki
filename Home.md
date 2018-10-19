@@ -23,6 +23,14 @@ _Tony Stark's Tower_
 * Location: 4 Times Square, Condé Nast Building, Midtown Manhattan;
 * Wikipedia link: https://en.wikipedia.org/wiki/Stark_Tower
 * Image address: https://vignette.wikia.nocookie.net/ironman/images/b/b8/Photo%28178%29.JPG/revision/latest?cb=20130606143600
+
+_Spider-Man's Hometown_
+* Location: Forest Hills, New York
+  * Web page for image: http://www.movie-locations.com/movies/s/Spider-Man.php
+  * School: Midtown High School
+    * http://marvel.wikia.com/wiki/Midtown_High_School
+* Marvel Directory: http://www.marveldirectory.com/individuals/s/spiderman.htm
+
     
 _Jessica Jones' office/apartment_
 * Location: Somewhere in New York.
