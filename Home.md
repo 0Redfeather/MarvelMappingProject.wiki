@@ -20,14 +20,14 @@ This is the info for our Marvel Map
 ## Heroe Locations:
 
 _Tony Stark's Tower__
-   Location: 4 Times Square, Condé Nast Building, Midtown Manhattan;
-   Wikipedia link: https://en.wikipedia.org/wiki/Stark_Tower
-   Image address: https://vignette.wikia.nocookie.net/ironman/images/b/b8/Photo%28178%29.JPG/revision/latest?cb=20130606143600
+* Location: 4 Times Square, Condé Nast Building, Midtown Manhattan;
+* Wikipedia link: https://en.wikipedia.org/wiki/Stark_Tower
+* Image address: https://vignette.wikia.nocookie.net/ironman/images/b/b8/Photo%28178%29.JPG/revision/latest?cb=20130606143600
     
- Jessica Jones' office/apartment
-    Location: Somewhere in New York.
-    Wikipedia link:
-    Image Address: 
+__Jessica Jones' office/apartment
+* Location: Somewhere in New York.
+* Wikipedia link:
+* Image Address: 
     
- Dr. Strange's Layer
-  Location
+__Dr. Strange's Layer
+* Location
