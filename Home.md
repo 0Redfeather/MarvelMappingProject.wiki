@@ -4,11 +4,11 @@ This is the info for our Marvel Map
 
 ***
 
-**Our Goals:**
+# **Our Goals:**
 
   * Develop a Narrative: Origins of Marvel Heroes and possibly Villains in New York City
   * Create a web page displaying a map of locations for those origins
-   `` * Title with description of the narrative
+   `` * Title with description of the narrativ
     edge to edge map (no margin)
     15 places of memory
         Custom marker with custom interactive popup with name, image (open source), and link to wiki
