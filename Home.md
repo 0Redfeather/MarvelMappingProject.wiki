@@ -37,10 +37,13 @@ _Captain America (film & comic)_
 * Captain America Statue in Brooklyn: https://www.google.com/maps/uv?hl=en&pb=!1s0x89c25ac0272f115d%3A0x94874c1b1274b46e!2m22!2m2!1i80!2i80!3m1!2i20!16m16!1b1!2m2!1m1!1e1!2m2!1m1!1e3!2m2!1m1!1e5!2m2!1m1!1e4!2m2!1m1!1e6!3m1!7e115!4shttps%3A%2F%2Flh5.googleusercontent.com%2Fp%2FAF1QipNnnffjs1Z30O4ID8xKbIreONwTB0bXx5CYQMh_%3Dw269-h200-k-no!5scaptain%20america%20brooklyn%20-%20Google%20Search&imagekey=!1e10!2sAF1QipM_rr07ygCSMo3SKLqBQ6wu7Lf2vCzGqCO3b5df&sa=X&ved=2ahUKEwjy7YmBkpPeAhUK2qwKHZ5pC0AQoiowIXoECAsQCQ#
 
     
-_Jessica Jones' office/apartment_
-* Location: Somewhere in New York.
-* Wikipedia link:
-* Image Address: 
+_Jessica Jones' office/apartment (TV Series)_
+* Location: Hell's Kitchen
+* Wikipedia link: https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)
+
+_ Gem Theater: Base and Home of Jessica Jones & Luke Cage (Comic)_
+* Location: 42nd street near Time Square
+* Wikipedia Link: http://marvel.wikia.com/wiki/Gem_Theater
     
 _Dr. Strange's Layer_
 * Location:
