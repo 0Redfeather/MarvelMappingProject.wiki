@@ -68,8 +68,8 @@ _Dr. Strange's Sanctorum_
 * Image Adress: 
 
 _Jessica Jones's Filming locations_
-*Link: https://untappedcities.com/2015/12/01/nyc-film-locations-for-jessica-jones-netflixs-new-marvel-series/?displayall=true
-  *Luke Cage' Bar: Horseshoe Bar
+* Link: https://untappedcities.com/2015/12/01/nyc-film-locations-for-jessica-jones-netflixs-new-marvel-series/?displayall=true
+  * Luke Cage' Bar: Horseshoe Bar
 
 ## Villains locations:
 
