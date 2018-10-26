@@ -67,6 +67,10 @@ _Dr. Strange's Sanctorum_
 * Wiki link: http://www.movie-locations.com/movies/d/Doctor-Strange.php
 * Image Adress: 
 
+_Jessica Jones's Filming locations_
+*Link: https://untappedcities.com/2015/12/01/nyc-film-locations-for-jessica-jones-netflixs-new-marvel-series/?displayall=true
+  *Luke Cage' Bar: Horseshoe Bar
+
 ## Villains locations:
 
 _Oscorp Tower_
