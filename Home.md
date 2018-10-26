@@ -90,4 +90,5 @@ _King Pin_
 
 _Avengers (film)_
 * Location of Hawkeye and Black Widow crashing their ship in New York: 101 Park Avenue
+  *Apartment: http://marvel.wikia.com/wiki/Clint_Barton%27s_Apartment_Building
 * Location where Thor takes Loki into "intergalactic custody": Bethesda Terrace, Central Park
