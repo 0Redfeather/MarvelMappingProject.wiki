@@ -39,6 +39,8 @@ _Spider-Man's Hometown (film and Comic)_
 * Staten Island Ferry
   * In _Spider-Man: Homecoming_, Spider-Man breaks up a clandestine arms deal on the ferry
   * Boat leaves from the Whitehall Terminal at the southern end of Whitehall Street, Lower Manhattan
+* Brooklyn-Battery Tunnel Ventilation Shaft
+  * In _Spider-Man: Homecoming_, Peter Parker gets yelled by Tony Stark
 * Marvel Directory: http://www.marveldirectory.com/individuals/s/spiderman.htm
 
 _Captain America (film & comic)_
