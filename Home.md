@@ -74,8 +74,8 @@ _Jessica Jones's Filming locations_
 ## Villains locations:
 
 _Oscorp Tower_
-* Location:
-* Link:
+* Location: Hearst Tower
+* Link: https://en.wikipedia.org/wiki/Hearst_Tower_(Manhattan)
 
 _Bullseye Hometown_
 * Location: The Bronx
