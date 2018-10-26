@@ -51,7 +51,7 @@ _Captain America (film & comic)_
 
     
 _Jessica Jones' office/apartment (TV Series)_
-* Location: Hell's Kitchen
+* Location: 485 W. 48th St. in Hell's Kitchen
 * Wikipedia link: https://en.wikipedia.org/wiki/Jessica_Jones_(TV_series)
 
 _Gem Theater: Base and Home of Jessica Jones & Luke Cage (Comic)_
